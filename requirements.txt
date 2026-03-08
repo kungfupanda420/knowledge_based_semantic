@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pypdf2
+sentence-transformers
+faiss-cpu
+transformers
+torch
+python-multipart
