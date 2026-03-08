@@ -8,7 +8,7 @@ class DocumentUploadResponse(BaseModel):
 
 class QuestionRequest(BaseModel):
     question: str
-    top_k: int = 5
+    top_k: int = 10
 
 class AnswerResponse(BaseModel):
     answer: str

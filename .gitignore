@@ -2,5 +2,5 @@
 *.index*
 /uploads
 *.db
-/__pycache__
+/__*
 *.pyc
